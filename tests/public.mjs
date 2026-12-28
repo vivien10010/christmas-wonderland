@@ -6,7 +6,7 @@ export default async function ({ page, capture, wait, width, height }) {
   console.log('Guest page', url.href)
   assert.equal(url.protocol, 'https:')
   const cover = await page.locator('meta[property="og:image"]').getAttribute('content')
-  assert.equal(cover, new URL('/christmas.jpg', url).href)
+  assert.equal(cover, new URL('./christmas.jpg', url).href)
   await wait(1200)
   await capture('welcome')
   await page.touchscreen.tap(Math.round(width / 2), Math.round(height * 0.22))

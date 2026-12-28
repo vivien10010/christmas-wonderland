@@ -1,6 +1,6 @@
 # Christmas Wonderland · 圣诞梦境
 
-[**在线体验**](https://christmas-wonderland.eagerigloo4096.chatgpt.site/)　·　[实机画册](./screenshots/README.md)　·　[制作与验收记录](./docs/review.md)　·　[MIT 许可](./LICENSE)
+[**在线体验**](https://vivien10010.github.io/christmas-wonderland/)　·　[实机画册](./screenshots/README.md)　·　[制作与验收记录](./docs/review.md)　·　[MIT 许可](./LICENSE)
 
 用 Three.js、WebGL 2、TypeScript 和 Vite 构建的交互式北欧圣诞小镇。你可以亲手装扮圣诞树，乘火车穿过松林，从摩天轮上看烟花，或给朋友写一张可以探索的立体贺卡。
 
@@ -8,7 +8,7 @@
 
 ## 第一次打开
 
-手机或电脑用支持 WebGL 2 的浏览器[进入小镇](https://christmas-wonderland.eagerigloo4096.chatgpt.site/)。如需离线使用，按下文步骤运行 `npm run build` 后双击根目录生成的 **Christmas Wonderland.html**。字体、音乐、音效、几何生成器与着色器均随文件携带。
+手机或电脑用支持 WebGL 2 的浏览器[进入小镇](https://vivien10010.github.io/christmas-wonderland/)。如需离线使用，按下文步骤运行 `npm run build` 后双击根目录生成的 **Christmas Wonderland.html**。字体、音乐、音效、几何生成器与着色器均随文件携带。
 
 1. 等第一班火车经过，轻点画面唤醒声音。点击圣诞树，选一枚姜饼人，拖到树枝上松手。
 2. 在空白处左右拖动，转到背面。点一件挂饰可以继续移动，也能在面板里调整大小和角度。
@@ -75,6 +75,10 @@ npm run preview
 `npm test` 运行严格类型检查与树编辑器测试。`npm run build` 同时产生网页站点 `dist/` 和单文件 `Christmas Wonderland.html`。`npm run preview` 可在本机查看生产版，默认地址为 [http://127.0.0.1:4173/](http://127.0.0.1:4173/)。
 
 发布到静态主机时，请完整复制 `dist/`，保留 `audio/`、`assets/` 与 `postcard.cw` 的相对路径。`dist/index.html` 应通过 HTTP 服务访问。支持自定义子目录。首次安装依赖需要 npm 软件包或相应缓存，打开交付的单文件无需安装。
+
+### GitHub Pages
+
+[线上小镇](https://vivien10010.github.io/christmas-wonderland/) 使用本仓库 `gh-pages` 分支的根目录。`main` 保存源码。发布新版本时运行 `npm test` 和 `npm run build`，将 `dist/` 里的内容同步到 `gh-pages` 分支根目录，保留 `.nojekyll` 文件并推送该分支。
 
 ## 源码与素材
 
