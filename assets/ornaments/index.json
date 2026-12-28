@@ -1,0 +1,691 @@
+{
+  "project": "Christmas Wonderland",
+  "format": "glTF 2.0",
+  "unit": "metre",
+  "up": "+Y",
+  "front": "+Z",
+  "totals": {
+    "files": 17,
+    "bytes": 796528,
+    "vertices": 17772,
+    "triangles": 18126
+  },
+  "items": [
+    {
+      "kind": "red",
+      "name": "绯红金属球",
+      "en": "Ruby",
+      "file": "red.glb",
+      "bytes": 16424,
+      "vertices": 327,
+      "triangles": 504,
+      "sizeMeters": [
+        0.43,
+        0.5043,
+        0.423467
+      ],
+      "materials": [
+        {
+          "name": "red_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "gold",
+      "name": "鎏金镜面球",
+      "en": "Gold",
+      "file": "gold.glb",
+      "bytes": 16408,
+      "vertices": 327,
+      "triangles": 504,
+      "sizeMeters": [
+        0.426,
+        0.5003,
+        0.419528
+      ],
+      "materials": [
+        {
+          "name": "gold_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "silver",
+      "name": "银白玻璃球",
+      "en": "Pearl",
+      "file": "silver.glb",
+      "bytes": 35012,
+      "vertices": 759,
+      "triangles": 1008,
+      "sizeMeters": [
+        0.438,
+        0.4803,
+        0.433713
+      ],
+      "materials": [
+        {
+          "name": "silver_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "crystal",
+      "name": "水晶雪球",
+      "en": "Crystal",
+      "file": "crystal.glb",
+      "bytes": 82888,
+      "vertices": 1877,
+      "triangles": 1888,
+      "sizeMeters": [
+        0.442,
+        0.5103,
+        0.423467
+      ],
+      "materials": [
+        {
+          "name": "crystal_glass",
+          "metallic": 0.12,
+          "roughness": 0.118,
+          "alpha": 0.28,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        },
+        {
+          "name": "crystal_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        },
+        {
+          "name": "crystal_matte",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "bow",
+      "name": "丝绒蝴蝶结",
+      "en": "Velvet bow",
+      "file": "bow.glb",
+      "bytes": 23092,
+      "vertices": 477,
+      "triangles": 720,
+      "sizeMeters": [
+        0.756784,
+        0.64481,
+        0.277588
+      ],
+      "materials": [
+        {
+          "name": "bow_satin",
+          "metallic": 0.28,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "bell",
+      "name": "圣诞铃铛",
+      "en": "Bells",
+      "file": "bell.glb",
+      "bytes": 47096,
+      "vertices": 998,
+      "triangles": 1384,
+      "sizeMeters": [
+        0.491399,
+        0.432662,
+        0.281448
+      ],
+      "materials": [
+        {
+          "name": "bell_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        },
+        {
+          "name": "bell_matte",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "ginger",
+      "name": "姜饼人",
+      "en": "Gingerbread",
+      "file": "ginger.glb",
+      "bytes": 78416,
+      "vertices": 1889,
+      "triangles": 1074,
+      "sizeMeters": [
+        0.455601,
+        0.52028,
+        0.113919
+      ],
+      "materials": [
+        {
+          "name": "ginger_matte",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "ginger_satin",
+          "metallic": 0.28,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "ginger_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "cane",
+      "name": "拐杖糖",
+      "en": "Candy cane",
+      "file": "cane.glb",
+      "bytes": 44912,
+      "vertices": 976,
+      "triangles": 960,
+      "sizeMeters": [
+        0.299727,
+        0.529592,
+        0.118991
+      ],
+      "materials": [
+        {
+          "name": "cane_satin",
+          "metallic": 0.28,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "cane_matte",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "cane_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "flake",
+      "name": "六角雪花",
+      "en": "Snowflake",
+      "file": "flake.glb",
+      "bytes": 45792,
+      "vertices": 1087,
+      "triangles": 844,
+      "sizeMeters": [
+        0.415851,
+        0.517204,
+        0.045682
+      ],
+      "materials": [
+        {
+          "name": "flake_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "star",
+      "name": "小金星",
+      "en": "Star",
+      "file": "star.glb",
+      "bytes": 5876,
+      "vertices": 105,
+      "triangles": 84,
+      "sizeMeters": [
+        0.427975,
+        0.453029,
+        0.1305
+      ],
+      "materials": [
+        {
+          "name": "star_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "deer",
+      "name": "驯鹿玩偶",
+      "en": "Reindeer",
+      "file": "deer.glb",
+      "bytes": 65308,
+      "vertices": 1407,
+      "triangles": 1782,
+      "sizeMeters": [
+        0.513787,
+        0.541588,
+        0.309635
+      ],
+      "materials": [
+        {
+          "name": "deer_matte",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "deer_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        },
+        {
+          "name": "deer_satin",
+          "metallic": 0.28,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "gift",
+      "name": "迷你礼盒",
+      "en": "Present",
+      "file": "gift.glb",
+      "bytes": 21520,
+      "vertices": 485,
+      "triangles": 244,
+      "sizeMeters": [
+        0.318585,
+        0.334485,
+        0.293879
+      ],
+      "materials": [
+        {
+          "name": "gift_matte",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "gift_satin",
+          "metallic": 0.28,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lights",
+      "name": "彩色灯串",
+      "en": "Fairy lights",
+      "file": "lights.glb",
+      "bytes": 48344,
+      "vertices": 936,
+      "triangles": 1310,
+      "sizeMeters": [
+        1.501914,
+        0.622216,
+        0.411286
+      ],
+      "materials": [
+        {
+          "name": "lights_luminous_LED_1",
+          "metallic": 0.09,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0.54,
+            0.037994,
+            0.014753
+          ]
+        },
+        {
+          "name": "lights_luminous_LED_2",
+          "metallic": 0.09,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0.54,
+            0.322489,
+            0.049055
+          ]
+        },
+        {
+          "name": "lights_luminous_LED_3",
+          "metallic": 0.09,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0.04482,
+            0.54,
+            0.497287
+          ]
+        },
+        {
+          "name": "lights_luminous_LED_4",
+          "metallic": 0.09,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0.483374,
+            0.132246,
+            0.54
+          ]
+        },
+        {
+          "name": "lights_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "ribbon",
+      "name": "香槟金丝带",
+      "en": "Gold ribbon",
+      "file": "ribbon.glb",
+      "bytes": 8964,
+      "vertices": 161,
+      "triangles": 264,
+      "sizeMeters": [
+        1.456058,
+        0.675444,
+        0.348344
+      ],
+      "materials": [
+        {
+          "name": "ribbon_satin",
+          "metallic": 0.28,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "topper",
+      "name": "金色五角星",
+      "en": "Golden star",
+      "file": "topper.glb",
+      "bytes": 51140,
+      "vertices": 1160,
+      "triangles": 1080,
+      "sizeMeters": [
+        1.152638,
+        1.098084,
+        0.33988
+      ],
+      "materials": [
+        {
+          "name": "topper_luminous",
+          "metallic": 0.09,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0.44,
+            0.2112,
+            0.033
+          ]
+        },
+        {
+          "name": "topper_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "sunburst",
+      "name": "八芒星冠",
+      "en": "Sunburst",
+      "file": "sunburst.glb",
+      "bytes": 102408,
+      "vertices": 2367,
+      "triangles": 2400,
+      "sizeMeters": [
+        1.25,
+        1.25,
+        0.35148
+      ],
+      "materials": [
+        {
+          "name": "sunburst_luminous",
+          "metallic": 0.09,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0.44,
+            0.2112,
+            0.033
+          ]
+        },
+        {
+          "name": "sunburst_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    },
+    {
+      "kind": "iceStar",
+      "name": "冰晶星冠",
+      "en": "Ice crown",
+      "file": "iceStar.glb",
+      "bytes": 102928,
+      "vertices": 2434,
+      "triangles": 2076,
+      "sizeMeters": [
+        1.066838,
+        1.226,
+        0.34452
+      ],
+      "materials": [
+        {
+          "name": "iceStar_ice",
+          "metallic": 0.09,
+          "roughness": 0.33,
+          "alpha": 1,
+          "emissiveLinear": [
+            0.2068,
+            0.3432,
+            0.44
+          ]
+        },
+        {
+          "name": "iceStar_metal",
+          "metallic": 0.73,
+          "roughness": 0.209,
+          "alpha": 1,
+          "emissiveLinear": [
+            0,
+            0,
+            0
+          ],
+          "clearcoat": 0.63,
+          "clearcoatRoughness": 0.16
+        }
+      ]
+    }
+  ]
+}

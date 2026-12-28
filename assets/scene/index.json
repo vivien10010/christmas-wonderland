@@ -1,0 +1,42 @@
+{
+  "filename": "Christmas-Wonderland.glb",
+  "format": "glTF 2.0",
+  "units": "m",
+  "up": "+Y",
+  "bytes": 45695848,
+  "nodes": 1837,
+  "uniqueMeshes": 556,
+  "meshNodes": 1256,
+  "materials": 176,
+  "embeddedImages": 8,
+  "extensions": [
+    "KHR_materials_emissive_strength",
+    "KHR_materials_clearcoat",
+    "KHR_materials_ior"
+  ],
+  "requiredExtensions": [],
+  "children": [
+    "Snowfield",
+    "Fir grove",
+    "Nordic village",
+    "North Pole railway & Étoile",
+    "The village Christmas tree"
+  ],
+  "meshCount": 1256,
+  "vertices": 1267565,
+  "triangles": 970665,
+  "bulbs": 1809,
+  "emissiveMeshNodes": 323,
+  "bounds": {
+    "min": [
+      -22.103,
+      -0.93,
+      -19.103
+    ],
+    "max": [
+      22.103,
+      10.525,
+      19.103
+    ]
+  }
+}

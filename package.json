@@ -1,0 +1,31 @@
+{
+  "name": "christmas-wonderland",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://christmas-wonderland.eagerigloo4096.chatgpt.site/",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "vite build && node scripts/portable.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node scripts/portable.mjs",
+    "test": "npm run check && node src/tree/verify.mjs",
+    "models": "node scripts/ornaments.mjs",
+    "review": "node scripts/review.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.2.5",
+    "@fontsource/great-vibes": "^5.2.5",
+    "lucide": "^0.545.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/three": "^0.180.0",
+    "playwright": "^1.56.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.9"
+  }
+}

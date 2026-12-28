@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#080f1c" />
+    <title>实机画册 · Christmas Wonderland</title>
+    <style>
+      @font-face {
+        font-family: Vibes;
+        src: url('./GreatVibes.woff2') format('woff2');
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        color-scheme: dark;
+        --gold: #ffdf9f;
+        --ivory: #fff3da;
+        --pale: #b3bfd1;
+        --edge: clamp(12px, 3vw, 72px);
+      }
+      body {
+        background: radial-gradient(ellipse 70% 94% at 50% 42%, #152c4a 0%, #0c1729 62%, #070f1e);
+        color: var(--ivory);
+        height: 100vh;
+        height: 100dvh;
+        margin: 0;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        font-family: Georgia, 'Songti SC', 'STSong', serif;
+        padding: max(0px, env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right))
+          max(0px, env(safe-area-inset-bottom)) max(var(--edge), env(safe-area-inset-left));
+        overflow: hidden;
+      }
+      a,
+      button {
+        font: inherit;
+        color: inherit;
+        text-decoration: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      header,
+      footer,
+      nav,
+      .caption {
+        display: flex;
+        align-items: center;
+      }
+      header,
+      footer {
+        justify-content: space-between;
+        gap: 14px;
+      }
+      header {
+        height: clamp(52px, 8vh, 90px);
+      }
+      header h1 {
+        font:
+          normal clamp(24px, 2.55vw, 42px)/1 Vibes,
+          cursive;
+        letter-spacing: 0.025em;
+        color: var(--gold);
+        padding-top: 0.16em;
+        margin: 0;
+      }
+      header a,
+      .source {
+        font-size: 14px;
+        letter-spacing: 0.08em;
+        color: var(--gold);
+        white-space: nowrap;
+        padding: 0.6em 0;
+      }
+      header span {
+        margin-left: 0.3em;
+      }
+      main {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 0;
+        height: 100%;
+        min-width: 0;
+        position: relative;
+      }
+      main a {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        -webkit-user-select: none;
+        user-select: none;
+        touch-action: pan-y pinch-zoom;
+      }
+      main img {
+        display: block;
+        max-width: 100%;
+        max-height: 100%;
+        box-shadow:
+          0 0 0 1px #f9d59f44,
+          0 14px 50px #03081176;
+        object-fit: contain;
+        cursor: zoom-in;
+      }
+      footer {
+        min-height: clamp(68px, 11vh, 115px);
+        padding: 10px 0;
+      }
+      .caption {
+        gap: clamp(18px, 2vw, 52px);
+        min-width: 0;
+      }
+      .index {
+        font-variant-numeric: tabular-nums;
+        letter-spacing: 0.05em;
+        display: flex;
+        align-items: center;
+        gap: 0.55em;
+        font-size: 16px;
+        color: var(--gold);
+      }
+      .index small {
+        color: var(--pale);
+        font-size: 0.79em;
+      }
+      h2,
+      p {
+        margin: 0;
+        letter-spacing: 0.045em;
+        font-weight: normal;
+      }
+      h2 {
+        font-size: clamp(16px, 1.28vw, 23px);
+      }
+      p {
+        color: var(--pale);
+        font-size: clamp(12px, 0.92vw, 16px);
+        margin-top: 0.28em;
+      }
+      nav {
+        gap: 10px;
+        flex-shrink: 0;
+      }
+      .source {
+        margin-right: 1.15em;
+      }
+      button {
+        height: 42px;
+        width: 42px;
+        background: #0f2440;
+        border: 1px solid #efca8566;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        cursor: pointer;
+      }
+      button svg {
+        width: 19px;
+        fill: none;
+        stroke: var(--gold);
+        stroke-width: 1.55;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      button:last-child svg {
+        transform: rotate(180deg);
+      }
+      a:hover {
+        color: white;
+      }
+      button:hover {
+        background: #1f3650;
+        border-color: var(--gold);
+      }
+      :focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 3px;
+      }
+      @media (max-width: 680px) {
+        header {
+          height: 64px;
+        }
+        header a {
+          font-size: 13px;
+        }
+        footer {
+          padding: 13px 0 20px;
+          min-height: 94px;
+        }
+        .caption {
+          align-items: start;
+          flex-direction: column;
+          gap: 5px;
+        }
+        .index {
+          font-size: 14px;
+        }
+        nav {
+          gap: 7px;
+        }
+        .source {
+          display: none;
+        }
+        p {
+          line-height: 1.45;
+        }
+      }
+      @media (max-height: 510px) {
+        header {
+          height: 38px;
+        }
+        header h1 {
+          font-size: 21px;
+        }
+        footer {
+          min-height: 50px;
+          padding: 4px 0;
+        }
+        .caption {
+          flex-direction: row;
+          align-items: center;
+          gap: 18px;
+        }
+        .index {
+          font-size: 14px;
+        }
+        button {
+          height: 38px;
+          width: 38px;
+        }
+        p {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1 lang="en">Christmas Wonderland</h1>
+      <a href="../Christmas%20Wonderland.html">进入小镇 <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+      <a
+        id="original"
+        draggable="false"
+        href="./01-welcome.png"
+        target="_blank"
+        rel="noopener"
+        aria-label="新标签页查看原图"
+        ><img id="print" draggable="false" alt="小镇的第一班车" src="./01-welcome.png"
+      /></a>
+    </main>
+    <footer>
+      <div class="caption" aria-live="polite" aria-atomic="true">
+        <div class="index"><span id="number">01</span><small id="count">/ 16</small></div>
+        <div>
+          <h2 id="title">小镇的第一班车</h2>
+          <p id="details">镇前全景与完整操作界面</p>
+        </div>
+      </div>
+      <nav aria-label="翻页">
+        <a class="source" id="source" href="./01-welcome.png" target="_blank" rel="noopener">1920 × 1080 ↗</a>
+        <button type="button" id="prev" aria-label="上一张">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+        </button>
+        <button type="button" id="next" aria-label="下一张">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+        </button>
+      </nav>
+    </footer>
+    <script>
+      const photos = [
+        ['01-welcome.png', '小镇的第一班车', '镇前全景与完整操作界面', '1920 × 1080'],
+        ['02-aerial.png', '环线之上', '小镇、冰湖、山林和环形铁路', '1920 × 1080'],
+        ['03-market.png', '钟楼下的可可摊', '烘焙屋、邮筒和集市里的雪人', '1920 × 1080'],
+        ['04-pond.png', '结冰的湖面', '木桥灯影和雪地里的小鹿', '1920 × 1080'],
+        ['05-express.png', '北国快车 25 号', '从车头前方跟拍蒸汽机车', '1920 × 1080'],
+        ['06-platform.png', '北极车站', '车头驶过挂满灯串的月台', '1920 × 1080'],
+        ['07-tunnel.png', '穿过雪岭隧道', '从车头看隧道内的砌石与壁灯', '1920 × 1080'],
+        ['08-gondola.png', '升到树梢', '从吊舱俯看广场和远处村庄', '1920 × 1080'],
+        ['09-decorate.png', '挂上一枚姜饼人', '十七种挂饰预览和姿态调节', '1920 × 1080'],
+        ['10-ornaments.png', '雪枝上的倒影', '玻璃球、铃铛、红绸和螺旋灯线', '1920 × 1080'],
+        ['11-presents.png', '树下的礼物', '近看包装纸、吊牌和缎带', '1920 × 1080'],
+        ['12-portrait.png', '掌心里的广场', '竖屏触控模拟的开场画面', '780 × 1688'],
+        ['13-touch.png', '指尖装扮', '触屏放置与调整挂饰', '780 × 1688'],
+        ['14-treetop.png', '树顶点亮的一刻', '广场还在暗处，星光已落到树枝上', '1920 × 1080'],
+        ['15-fireworks.png', '钟楼上空的烟花', '红金双焰与驶入广场的列车', '1920 × 1080'],
+        ['16-postcard.png', '寄给小雪的祝福', '演出尾声导出的 4K 纪念图示例', '3840 × 2160'],
+      ]
+      const byId = (id) => document.getElementById(id)
+      let index = 0,
+        finger = null,
+        swiped = false
+      const read = () =>
+        Math.max(0, Math.min(photos.length - 1, (Number.parseInt(location.hash.slice(1), 10) || 1) - 1))
+      function flip(i) {
+        index = ((i % photos.length) + photos.length) % photos.length
+        const [file, caption, note, dimensions] = photos[index]
+        const picture = byId('print')
+        picture.src = file
+        picture.alt = caption + ' · ' + note
+        byId('original').href = byId('source').href = file
+        byId('source').textContent = dimensions + ' ↗'
+        byId('number').textContent = String(index + 1).padStart(2, '0')
+        byId('title').textContent = caption
+        byId('details').textContent = note
+      }
+      function go(i) {
+        flip(i)
+        try {
+          history.replaceState(null, '', '#' + (index + 1))
+        } catch {}
+      }
+      byId('prev').onclick = () => go(index - 1)
+      byId('next').onclick = () => go(index + 1)
+      addEventListener('hashchange', () => flip(read()))
+      addEventListener('keydown', (e) => {
+        if (e.altKey || e.ctrlKey || e.metaKey) return
+        if (e.key === 'ArrowLeft') go(index - 1)
+        if (e.key === 'ArrowRight') go(index + 1)
+        if (e.key === 'Home') go(0)
+        if (e.key === 'End') go(photos.length - 1)
+      })
+      const surface = byId('original')
+      surface.addEventListener('dragstart', (e) => e.preventDefault())
+      surface.addEventListener('pointerdown', (e) => {
+        if (e.isPrimary) surface.setPointerCapture(e.pointerId)
+        swiped = false
+        finger = e.isPrimary ? { x: e.clientX, y: e.clientY } : null
+      })
+      surface.addEventListener('pointercancel', () => {
+        finger = null
+      })
+      surface.addEventListener('pointerup', (e) => {
+        if (!finger) return
+        const dx = e.clientX - finger.x,
+          dy = e.clientY - finger.y
+        finger = null
+        if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.45) {
+          swiped = true
+          go(index + (dx > 0 ? -1 : 1))
+        }
+      })
+      surface.addEventListener('click', (e) => {
+        if (swiped && e.detail > 0) e.preventDefault()
+        swiped = false
+      })
+      byId('count').textContent = '/ ' + photos.length
+      flip(read())
+    </script>
+  </body>
+</html>

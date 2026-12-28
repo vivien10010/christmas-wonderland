@@ -1,0 +1,19 @@
+node_modules
+.DS_Store
+dist
+.review
+.originals
+/sites/
+/.tools/
+.env
+.env.*
+*.pem
+*.key
+.npmrc
+.idea/
+.vscode/
+*.zip
+*.log
+
+Christmas Wonderland.html
+Christmas-Wonderland.mp4
